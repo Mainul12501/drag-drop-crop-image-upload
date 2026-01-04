@@ -28,7 +28,7 @@ A Laravel package that provides an elegant drag-and-drop image upload widget wit
 ### Via Composer (Packagist)
 
 ```bash
-composer require mainul/drag-drop-crop-image-upload
+composer require mainul12501/drag-drop-crop-image-upload
 ```
 
 Publish the assets and configuration:
