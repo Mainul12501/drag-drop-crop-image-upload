@@ -1,0 +1,25 @@
+{
+    "name": "mainul12501/drag-drop-crop-image-upload",
+    "description": "Laravel drag, drop, and crop image upload widget.",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": "^8.0",
+        "illuminate/support": "^9.0|^10.0|^11.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "DragDropCropImageUpload\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "DragDropCropImageUpload\\DragDropCropServiceProvider"
+            ],
+            "aliases": {
+                "DragDropCrop": "DragDropCropImageUpload\\Facades\\DragDropCrop"
+            }
+        }
+    }
+}
