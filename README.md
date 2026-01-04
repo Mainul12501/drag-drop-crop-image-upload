@@ -2,8 +2,8 @@
 
 A Laravel package that provides an elegant drag-and-drop image upload widget with built-in cropping functionality. Perfect for profile pictures, avatars, and any image upload that requires user-controlled cropping.
 
-[![Latest Version on Packagist](https://img.shields.io/packagist/v/mainul/drag-drop-crop-image-upload.svg)](https://packagist.org/packages/mainul12501/drag-drop-crop-image-upload)
-[![License](https://img.shields.io/packagist/l/mainul/drag-drop-crop-image-upload.svg)](https://packagist.org/packages/mainul12501/drag-drop-crop-image-upload)
+[![Latest Version on Packagist](https://img.shields.io/packagist/v/mainul12501/drag-drop-crop-image-upload.svg)](https://packagist.org/packages/mainul12501/drag-drop-crop-image-upload)
+[![License](https://img.shields.io/packagist/l/mainul12501/drag-drop-crop-image-upload.svg)](https://packagist.org/packages/mainul12501/drag-drop-crop-image-upload)
 
 ## Features
 
